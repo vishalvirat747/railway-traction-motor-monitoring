@@ -1,0 +1,201 @@
+Sample,Temperature,Vibration,Current,Condition,Detected_Status,Expected_Status,Correct,Alert_Level,Maintenance_Recommendation
+1,65.26114120471452,6.850496324767066,40.275282329606505,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+2,89.03729325619732,6.890164056081244,51.42845028604699,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+3,69.43368213422455,1.8445189345179058,37.574519191320434,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+4,63.49472886924639,7.457701058851037,40.98625332897905,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+5,63.41071938869889,7.256633716556678,40.29123264804412,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+6,97.90593497159867,6.648973453061323,48.689351413608925,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+7,63.823675540603524,1.5609455155603644,40.88836083119373,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+8,65.78316581653966,2.001534036992738,39.296238599874556,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+9,60.75388777384876,6.78967733861732,38.97185645041969,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+10,92.59316819233514,1.9516142865001973,46.212152570443614,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+11,70.65855770363159,7.087288906415919,40.772651172168295,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+12,64.7766622527015,6.040614392350479,39.92045837365235,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+13,65.18069062982308,8.231621056242643,39.42291710565663,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+14,65.90464202700083,6.982644115147378,36.49396588714141,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+15,98.42846844354506,7.375966516343387,53.16412778817219,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+16,62.27183763561578,2.4208382932808297,35.79444681162316,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+17,96.76057128140081,8.095227812904989,46.03785469947724,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+18,93.30110681119169,7.049825682543821,47.9860973835352,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+19,90.3480097068016,7.034281487403014,45.75078514509558,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+20,66.42077729190555,6.540287882883098,44.649803215052614,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+21,92.65024012299129,1.9033815451382974,47.44055165210901,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+22,61.30740705069813,2.0682379803812387,43.921428262847286,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+23,90.17755029631631,2.055390157559691,45.77964838274527,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+24,97.34546861533192,6.381524644560959,44.71817354766289,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+25,96.5658246968507,7.148492336616593,51.00197140138351,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+26,96.03934462849092,1.7959925835264527,45.69676109148301,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+27,95.87921741989604,1.7856945745920896,50.59732353343427,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+28,96.42149876273537,1.6426089508392054,46.96966082590149,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+29,92.07595498931803,7.393542301871226,54.634382316029615,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+30,92.53795304494487,7.481688064622161,51.651123707745995,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+31,67.46618047998346,2.569037894796184,39.263835651991386,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+32,62.738791506927534,1.733145671112343,37.55256914510368,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+33,94.76869487175769,7.170575987408322,51.10676319732008,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+34,97.48154974710808,2.003900567563372,49.36060223147195,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+35,94.20602950028614,2.8160507499768856,46.87700204329502,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+36,62.42852733075115,1.6787322505816662,41.447417245729554,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+37,94.32961164402245,7.357000247046046,51.89295049829418,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+38,64.78151326202938,1.7459618845794784,35.4554583259424,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+39,63.660455143798934,2.256919638297042,40.64228123239061,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+40,61.262783663864035,7.086590462925591,41.15595213918651,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+41,62.3484276913966,7.076862552972764,40.174626155338,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+42,61.57108910650813,7.178893680174141,41.682353579104706,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+43,98.24915372952583,2.316140615610471,40.866991896128724,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+44,92.18652488025464,7.25751763360433,52.05514380364883,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+45,96.54514305891814,8.926365745327361,52.283562042772665,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+46,98.40669692054179,7.477000881746601,52.60556500522319,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+47,94.05419226607896,7.379484610246633,46.90869914184971,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+48,64.28954417977997,6.757318226085448,40.245622418158966,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+49,101.94397570002053,1.4398204422224756,47.05878057112354,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+50,90.16185238643105,1.8584204402631699,48.266851790902095,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+51,65.19284005728639,6.461127611035347,37.854088872220096,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+52,97.03879324680403,1.780890010484859,45.64937576874593,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+53,65.13671551971144,6.674199826197092,46.43183226797598,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+54,96.90175706695403,5.987428706671197,50.74581725907771,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+55,63.01464060569484,7.426216667398112,37.6224377847019,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+56,94.6557906755993,7.252493639490228,53.46302077668049,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+57,91.39911077883266,6.832749382079526,48.100218755356174,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+58,63.04001230227887,2.5296362720843293,41.21494513288287,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+59,61.217348136994865,7.458930973527388,46.3664685910379,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+60,68.09739578165345,1.544189010213796,38.54729778140125,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+61,68.80073344755986,6.64616526719061,41.33145828443868,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+62,67.32390216028801,6.536534764210958,39.8214239318146,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+63,55.276197979792784,1.692683707599713,39.24229554582052,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+64,61.256650454105454,2.4897233911794907,35.7095758661181,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+65,63.67986653990905,7.065370288643046,44.323819867198345,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+66,90.69241354646168,2.348949125646488,45.03069918305876,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+67,92.05547404685615,7.231051737131636,50.796238782293884,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+68,63.19934936852361,2.0209406254970057,38.844059209414716,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+69,95.34055203575375,7.331065337260523,56.34406726458141,Multiple Abnormalities,"Overheating, Mechanical Abnormality, Abnormal Current","Overheating, Mechanical Abnormality",False,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+70,91.28655350351946,2.63991001239688,39.143736601432494,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+71,94.54464471489325,2.1764951619453727,45.8429756032051,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+72,93.13190144053821,1.9375633248928175,43.5209971960235,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+73,63.231905729167366,2.2548806291063075,41.07104645789514,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+74,92.92127121421804,2.2698799626299753,45.92189856262983,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+75,67.43858635651688,2.188888652577084,37.51301496723379,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+76,93.31945687940909,2.2241880815369783,46.83111079630039,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+77,94.93729521810755,7.058663691654391,55.1106595831537,Multiple Abnormalities,"Overheating, Mechanical Abnormality, Abnormal Current","Overheating, Mechanical Abnormality",False,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+78,93.2252858334925,7.273548690585019,49.191229390264425,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+79,64.34695639031834,7.549388425993595,42.47624904696409,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+80,97.44052890800191,7.652739403577165,50.084015366531034,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+81,67.04585891388489,6.844866621703272,40.97249905746533,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+82,94.60957083689695,7.048497982496359,52.380628101747654,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+83,62.54533795029958,2.627716182705638,36.98194785550089,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+84,91.3574341616368,7.579055436750034,53.16665077585174,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+85,66.87235945115647,7.31417275463214,39.963259681459256,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+86,62.308236885542506,7.037902279096863,37.96851486546367,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+87,97.92535920025325,1.9558827855493583,42.523508409622465,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+88,64.03584247504102,2.1238794362826874,38.30882634158807,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+89,92.5333388133007,7.121843605745956,50.97986628443489,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+90,93.47917047388661,1.8586885083145033,45.69614981207291,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+91,90.65574697550802,6.296268112811722,47.12622311499025,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+92,94.35965854486446,7.155453782799002,55.901424867798205,Multiple Abnormalities,"Overheating, Mechanical Abnormality, Abnormal Current","Overheating, Mechanical Abnormality",False,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+93,97.57297886960606,1.9520184410109718,44.94295137629194,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+94,91.99241190608657,1.994446059202283,44.13402408323959,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+95,95.96815568101427,1.751830716934303,46.55803954272352,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+96,99.59821673900774,1.9673719554629427,46.20513516629683,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+97,97.07043197513333,1.8796338584342491,45.67227744543125,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+98,95.03777720234538,7.048838049274416,46.907960864578136,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+99,95.07353052277684,2.149399487373635,49.353430823385125,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+100,67.87781247825562,2.645954737253467,37.69795731133585,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+101,67.61696191016203,7.091671002869176,46.56940879965302,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+102,92.57510514393455,1.7480834473457671,43.20182206366793,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+103,88.62831282707057,1.8422734934957716,42.72260201533891,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+104,95.45118135942862,7.17087798788858,57.504683356863545,Multiple Abnormalities,"Overheating, Mechanical Abnormality, Abnormal Current","Overheating, Mechanical Abnormality",False,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+105,97.85127151455815,1.826928903301279,42.30475598595493,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+106,96.47575751451951,1.6039300378938073,50.494376297563065,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+107,98.53832036216386,1.8592473043685886,39.86059641272737,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+108,99.06161712249624,6.942730077373691,54.95126524789384,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+109,90.2167170236169,1.8201874931138682,45.01573109915455,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+110,65.14094178129423,6.774967264260378,41.8685497970425,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+111,91.79713871185221,6.928810257489353,50.4811825268476,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+112,66.54331650217625,7.355807439044445,36.62607372448639,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+113,90.39765748779314,7.638838410949255,51.32925604791836,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+114,92.75454039033033,2.4653455926567567,45.347023902878576,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+115,68.53789155219148,7.033759240705055,46.18224377464596,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+116,100.26602252732961,6.875517925760463,53.88628380381742,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+117,66.93612784875545,2.4105894672597046,37.105229618259685,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+118,97.05815437999532,2.3175273460548764,39.723781540730656,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+119,91.45022446200268,5.98038391111995,48.92237266222177,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+120,67.15262676738789,2.4507071156288083,40.222284341259325,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+121,99.88584663671388,6.309949270892554,43.18647024257938,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+122,64.83335690331015,2.115219634681792,39.901915755717724,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+123,88.79767369988036,1.9732639881461636,41.08659149848544,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+124,67.00901764649012,7.183299123048424,37.180360641017934,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+125,63.45839924798992,1.6822359434333145,39.81196270818049,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+126,97.86542696150372,6.5071369768322285,52.01618606207138,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+127,93.40922714488268,1.7621381503212967,44.67890892013633,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+128,61.89427303274188,1.8339052083958454,36.40636632223345,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+129,100.89417539874917,7.017631775985865,47.20109796802966,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+130,95.64193973220267,6.9438359751545855,49.11612160186711,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+131,96.84250010013028,7.378753855023652,47.87799540955789,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+132,63.27254527806596,1.9174844908545068,33.09423650579325,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+133,60.45442681340434,2.4100622802333573,44.93490314050385,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+134,64.25289188133087,2.17296708891673,40.93375046363061,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+135,74.23664242536572,7.559787455717288,39.6162472255577,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+136,62.133378678198724,1.5180661039227283,40.61039090760167,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+137,62.73094776414709,1.5733238871206978,38.06028134727242,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+138,61.75535598915681,2.5061424905217695,42.64491927084835,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+139,64.97608207605015,7.739972069445013,40.23210492294285,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+140,62.41614739601521,2.4569372231808972,41.61673013105398,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+141,91.88826153702063,6.904830660958196,46.49752698646097,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+142,60.85160080710699,2.2778532642594924,45.728249921410395,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+143,90.80429727854258,7.281484618345285,47.397429723512694,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+144,93.53862384870591,6.703803037880565,46.544036921280735,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+145,95.14556488383448,6.584524941794481,51.081827303119354,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+146,64.8492856716526,6.880525976566795,37.277309013875204,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+147,63.269686008295004,7.377695612912878,41.502751562873144,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+148,62.067334265604345,7.049666152714613,42.25416137011537,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+149,59.99178415663589,2.1630080577139803,38.01212872316246,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+150,96.71179600577948,6.618370421728741,42.78047159734192,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+151,60.117372686350514,7.024042473330691,40.779167505164445,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+152,62.28705012468677,7.319296229388687,35.01543981319312,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+153,64.80176060405805,1.636695140071263,38.04449167659352,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+154,65.14219601394925,6.569793317358024,38.84633336731052,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+155,68.01887842764332,1.8269324391430555,42.507076336195425,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+156,91.61087943602715,2.158941253374585,49.3247058619737,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+157,57.58506649961813,6.601552372264762,41.73121638154162,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+158,94.39086384187102,2.111343762011393,43.18804443985254,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+159,65.2597693624187,1.9532968293823763,43.50334618497942,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+160,95.76326252990364,7.168801331037601,48.35249213551013,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+161,63.53718132778252,6.783720906090189,41.18335642713489,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+162,63.73704655753921,2.086932457068924,46.22620239593632,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+163,97.61337411029508,6.836988233916079,54.80485568865578,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+164,93.77577388093535,5.980937732411073,45.96765475633038,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+165,89.38762423692243,1.8945459547876073,45.05525513756866,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+166,70.02931193682585,2.098078212129249,39.34269841357341,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+167,97.48821674355047,5.894432345496058,50.94245823243426,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+168,67.3125955816609,6.26070687711008,43.43126212962079,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+169,66.01548922248324,6.792356043049599,41.898345598318855,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+170,101.81207857341319,2.0545598765175486,45.74466175890101,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+171,93.62191730137927,6.575077815267604,53.32134326617698,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+172,62.431748522273395,2.021469871165818,38.56702765970465,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+173,66.43693947723918,7.166831052643474,43.112619832773696,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+174,93.46995080343576,6.865062532353314,46.08494513687077,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+175,93.66712021977166,7.1886502465224265,53.027954466581406,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+176,92.23350402746712,2.260881776031698,49.066913576414855,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+177,66.24030470967111,7.938397906279033,37.67863240268928,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+178,61.26603589006575,6.110639875547861,44.48813293446755,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+179,66.96309696906218,1.9833245987268635,40.83990587895946,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+180,61.62353285810487,8.222875989808413,40.38766354592568,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+181,65.32818438381467,2.2177299871696077,41.44302769521014,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+182,65.67165207283739,6.604762772277344,41.414405071407984,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+183,100.6460734894251,2.4036260138464933,49.77955987991819,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+184,63.466352970706446,6.5051975898707095,39.62263923970106,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+185,65.16717473686609,2.3282574555412845,34.92260611085554,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+186,69.58865095838183,1.952597630426303,38.71935679015774,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+187,91.96368687421949,1.5035429984402693,47.46951175188575,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+188,65.2199539015652,6.355019550129473,36.11476368380915,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+189,63.99264590212962,7.834510762644697,39.22122594590918,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+190,90.49057114064568,1.9262770807742167,44.18182929075699,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+191,56.909340071175286,6.972852566741094,39.307196409373965,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+192,67.08861909444026,7.924478047472673,43.379695088643274,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+193,64.1933339283355,1.6680422273774989,47.72007940974958,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+194,65.17765530204346,7.006964645956473,39.92762473866999,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+195,65.59425428230357,6.927819794038029,38.27901397935929,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
+196,93.35942317627882,1.9901740189352004,43.369725686598706,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+197,92.86146265196851,2.0319290683075693,44.23506834773743,Overheating,Overheating,Overheating,True,YELLOW,Inspect motor cooling system.
+198,99.51197896574807,5.6745150958034944,54.36602740768985,Multiple Abnormalities,"Overheating, Mechanical Abnormality","Overheating, Mechanical Abnormality",True,RED,Multiple abnormalities detected. Prompt technical inspection recommended.
+199,68.7382555774929,1.3779829302775553,38.971937217758956,Normal,Normal,Normal,True,GREEN,Normal operation. Continue monitoring.
+200,63.885677402012625,6.29624415264109,37.66654993722737,Mechanical Issue,Mechanical Abnormality,Mechanical Abnormality,True,YELLOW,Recommend mechanical inspection.
